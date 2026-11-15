@@ -1,0 +1,2 @@
+# trade-recorder
+crypto trade recorder in Python, it pulls recent BTC/USD trades from Kraken’s public API, saves them to SQLite, and uses SQL to answer three questions: volume per hour, the ten largest trades, and buys versus sells.
