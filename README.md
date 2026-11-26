@@ -1,2 +1,32 @@
 # trade-recorder
-crypto trade recorder in Python, it pulls recent BTC/USD trades from Kraken’s public API, saves them to SQLite, and uses SQL to answer three questions: volume per hour, the ten largest trades, and buys versus sells.
+
+## Goal
+A crypto trade recorder in Python that pulls recent BTC/USD trades from Kraken’s public API, saves them to SQLite, and uses SQL to answer three questions: volume per hour, the ten largest trades, and buys versus sells.
+
+## Status
+- [x] fetch recent trades from Kraken
+- [ ] clean each trade into typed values
+- [ ] store in SQLite without duplicates
+- [ ] poll continuously with backoff and logging
+- [ ] answer the SQL questions
+
+## Usage
+```bash
+# Create a virtual environment
+python -m venv .venv
+
+# Activate it
+# Windows
+.venv\Scripts\activate
+# macOS and Linux
+source .venv/bin/activate
+
+# Install dependencies
+pip install -r requirements.txt
+
+# Run the fetcher
+cd recorder
+python fetch.py
+```
+## Output
+It prints the number of trades, the first trade and the last cursor.
