@@ -28,5 +28,10 @@ pip install -r requirements.txt
 cd recorder
 python fetch.py
 ```
+
 ## Output
 It prints the number of trades, the first trade and the last cursor.
+Currently: 
+```text
+1000 ['60320.00000', '0.00082738', 1795705441.9677022, 'b', 'l', '', 118111999] 1795705603781163492
+```
