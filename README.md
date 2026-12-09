@@ -24,9 +24,8 @@ source .venv/bin/activate
 # Install dependencies
 pip install -r requirements.txt
 
-# Run the fetcher
-cd recorder
-python fetch.py
+# Run the fetcher (from the repo root)
+python -m recorder.fetch
 ```
 
 ## Output
