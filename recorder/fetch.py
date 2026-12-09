@@ -1,7 +1,7 @@
 """Fetch recent public trades from Kraken's REST API"""
 import requests
 
-from config import PAIR, TRADES_ENDPOINT
+from recorder.config import PAIR, TRADES_ENDPOINT
 
 
 def fetch_trades(pair):
